@@ -11,8 +11,8 @@ setup(
         "python-dotenv==0.21.1",
         "PyJWT==2.9.0",
         "loguru==0.6.0",
-        "pandas==1.3.5",
-        "numpy==1.21.6",
+        "pandas==1.5.3",
+        "numpy==1.23.5",
         "minio==7.2.7",
         "Flask-Bcrypt==1.0.1",
         "requests==2.32.3",
@@ -22,7 +22,7 @@ setup(
         "Jinja2==3.1.6",
         "MarkupSafe==2.1.5",
         "Flask-PyMongo==2.3.0",
-        "pymongo==4.16.0",
+        "pymongo==4.20.2",
         "Flask-Cors==6.0.2"
     ],
     author='Berexia dev',
@@ -35,5 +35,5 @@ setup(
         'License :: OSI Approved :: MIT License',
         'Operating System :: OS Independent',
     ],
-    python_requires='>=3.6',
+    python_requires='>=3.11',
 )
